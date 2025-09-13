@@ -7,6 +7,7 @@ import time
 #from selenium.webdriver.common.by import By
 
 class LoginPage:
+    #alway add comment everywhere in you code
     # Login Page
     textbox_username_id = "Email"
     textbox_password_id = "Password"
